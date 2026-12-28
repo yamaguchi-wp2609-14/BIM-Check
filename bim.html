@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Zen+Maru+Gothic&display=swap"
+        rel="stylesheet">
+    <title>BMIチェック</title>
+</head>
+
+<body>
+    <header class="inner-wrap">
+        <div class="header">
+            <img class="header-log" src="./images/bmi-icon.png" alt="log">
+            <h1 class="header-h1">KARADA Checker</h1>
+        </div>
+    </header>
+
+    <main class="inner-wrap">
+        <div class="bmi-main">
+
+            <section>
+                <h2 class="bmi-h2">あなたのBMIをチェック</h2>
+
+                <form id="bmi-form" class="input-area">
+                    <div class="bmi-input">
+                        <p>
+                            <label class="bmi-item">身長(cm)</label> <br>
+                            <input id="height" class="form-text" type="text" placeholder="例:160">
+                            <span class="error-message" id="height-error"></span>
+                        </p>
+                        <p>
+                            <label class="bmi-item">体重（kg）</label><br>
+                            <input id="weight" class="form-text" type="text" placeholder="例:55">
+                            <span class="error-message" id="weight-error"></span>
+                        </p>
+                    </div>
+
+                    <p>
+                        <input id="bmi-btn" class="bmi-btn" type="button" value="BMIを計算する">
+                    </p>
+
+                </form>
+
+            </section>
+            <section class="inner-wrap">
+
+                <div class="result-sec">
+                    <h2>あなたのBMI</h2>
+                    <p class="result-bmi" id="result-bmi">--.-</p>
+                    <p class="result-text">BMIが25.0kg/㎡以上で肥満の範囲に入ります。</p>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <small>&copy;2026 BMI Calculator</small>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

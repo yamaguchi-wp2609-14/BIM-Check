@@ -1,0 +1,176 @@
+@charset "utf-8";
+
+
+
+:root {
+    /* カラー */
+    --color-bgc: #f5f7f2;
+    --color-main: #7f9c86;
+    --color-sub: #dce8de;
+    --color-white: #F9F9F2;
+    --color-text: #34483b;
+    --color-error: #ad6048;
+
+
+    /* 余白 */
+    --space-8: 8px;
+    --space-16: 16px;
+    --space-24: 24px;
+    --space-32: 32px;
+    --space-40: 40px;
+
+    /* フォントサイズ */
+    --text-12: 12px;
+    --text-14: 14px;
+    --text-20: 20px;
+    --text-32: 32px;
+    --text-24: 24px;
+
+    /* フォントウェイト */
+    --weight-m: 500;
+    --weight-b: 700;
+
+    /* 半径 */
+    --radius-15: 15px;
+    --radius-20: 20px;
+    --radius-5: 5px;
+}
+
+body {
+    font-size: 16px;
+    font-family: 'Zen Maru gothic', 'sans-serif';
+    background-color: var(--color-sub);
+    color: var(--color-text);
+}
+
+.inner-wrap {
+    width: 92%;
+    max-width: 408px;
+    margin: 0 auto;
+}
+
+/* ヘッダー背景 見出し位置設定 */
+.header {
+    background-color: var(--color-bgc);
+    margin-top: var(--space-32);
+    border-top-left-radius: var(--radius-20);
+    border-top-right-radius: var(--radius-20);
+    text-align: center;
+    padding-bottom: var(--space-8);
+}
+
+/* ヘッダーロゴサイズ 位置 */
+.header-log {
+    width: var(--text-32);
+    padding-top: var(--space-16);
+}
+
+/* ヘッダー見出しh1フォント */
+.header-h1 {
+    letter-spacing: 0.08rem;
+    font-size: var(--text-20);
+    font-weight: var(--weight-b);
+}
+
+
+/* メイン背景色 */
+.bmi-main {
+    background-color: var(--color-bgc);
+    border-bottom-left-radius: var(--radius-20);
+    border-bottom-right-radius: var(--radius-20);
+}
+
+
+/* ヘッダーh2の設定 */
+.bmi-h2 {
+    width: 78%;
+    text-align: center;
+    margin: 0 auto var(--space-32);
+    font-size: 14px;
+    font-weight: var(--weight-m);
+    letter-spacing: 0.05rem;
+    border-bottom: 2px solid var(--color-main);
+    padding-bottom: var(--space-16);
+
+
+}
+
+/* 測定結果表示場所の位置設定 */
+.result-sec {
+    background-color: var(--color-sub);
+    padding: var(--space-24) 0;
+    border-radius: 20px;
+    text-align: center;
+    margin: 0 var(--space-24);
+}
+
+/* メイン画面下余白 */
+.bmi-main {
+    padding-bottom: var(--space-24);
+}
+
+.input-area {
+    display: flex;
+    flex-direction: column;
+    /* gap: var(--space-24); */
+}
+
+.result-text {
+    font-size: var(--text-12);
+}
+
+.form-text {
+    background-color: #fff;
+    border: 2px solid var(--color-main);
+    border-radius: var(--radius-5);
+    padding: var(--space-16);
+    width: 300px;
+    height: 40px;
+}
+
+.bmi-input {
+    line-height: 1.5rem;
+    /* width: fit-content; */
+    margin: 0 auto;
+    margin-bottom: var(--space-16);
+}
+
+.bmi-item {
+
+    font-size: var(--text-14);
+    margin-bottom: var(--space-24);
+
+}
+
+/* ボタン設定 */
+.bmi-btn {
+    padding: var(--space-16);
+    background-color: var(--color-main);
+    color: var(--color-white);
+    font-weight: bold;
+    letter-spacing: 0.08rem;
+    border-radius: var(--radius-15);
+    display: block;
+    margin: var(--space-8) auto var(--space-24);
+}
+
+.bmi-btn:hover {
+    background-color: #157d7d;
+}
+
+.result-bmi {
+    padding: 8px 0;
+    font-size: var(--text-24);
+    font-weight: var(--weight-b);
+}
+
+/* フッター位置 */
+footer {
+    text-align: center;
+}
+
+/* エラー表示テキスト */
+.error-message {
+    font-size: var(--text-12);
+    color: var(--color-error);
+}
